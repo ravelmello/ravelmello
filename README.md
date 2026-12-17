@@ -6,8 +6,6 @@
 
 </div>
 
-# Ravel Mello
-
 > **Software Engineer** | **AI-Assisted Development** | **Full-Stack Development**
 
 <div align="center">
